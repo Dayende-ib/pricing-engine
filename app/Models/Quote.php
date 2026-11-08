@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Enums\PricingTier;
 use App\Enums\QuoteStatus;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -21,6 +22,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'currency',
     'valid_until',
     'notes',
+    'tier',
+    'share_token',
+    'responded_at',
 ])]
 class Quote extends Model
 {
@@ -35,6 +39,8 @@ class Quote extends Model
             'discount' => 'decimal:2',
             'total' => 'decimal:2',
             'valid_until' => 'date',
+            'responded_at' => 'datetime',
+            'tier' => PricingTier::class,
             'status' => QuoteStatus::class,
         ];
     }

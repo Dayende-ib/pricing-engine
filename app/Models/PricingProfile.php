@@ -21,6 +21,10 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'default_risk_reserve',
     'default_revision_hours',
     'is_default',
+    'company_name',
+    'company_details',
+    'quote_validity_days',
+    'quote_terms',
 ])]
 class PricingProfile extends Model
 {

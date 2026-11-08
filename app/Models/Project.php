@@ -26,6 +26,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'budget_min',
     'budget_max',
     'currency',
+    'duration_months',
 ])]
 class Project extends Model
 {

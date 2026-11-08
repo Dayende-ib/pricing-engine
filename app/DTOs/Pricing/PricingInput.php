@@ -39,6 +39,19 @@ class PricingInput
         }
     }
 
+    private static function durationFor(Project $project): int
+    {
+        if ($project->duration_months) {
+            return max(1, (int) $project->duration_months);
+        }
+
+        if ($project->deadline && $project->deadline->isFuture()) {
+            return max(1, (int) ceil(now()->diffInDays($project->deadline) / 30));
+        }
+
+        return 1;
+    }
+
     public static function fromProject(Project $project): self
     {
         $featureInputs = [];
@@ -70,7 +83,7 @@ class PricingInput
             riskLevel: $project->risk_level instanceof RiskLevel
                 ? $project->risk_level
                 : RiskLevel::tryFrom((string) $project->risk_level) ?? RiskLevel::Low,
-            projectDurationMonths: $project->deadline ? max(1, now()->diffInMonths($project->deadline)) : 1,
+            projectDurationMonths: self::durationFor($project),
             currency: $project->currency,
         );
     }
