@@ -1,7 +1,7 @@
 # Pricing Engine
 
 [![Tests](https://github.com/Dayende-ib/pricing-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/Dayende-ib/pricing-engine/actions/workflows/tests.yml)
-![PHP 8.3](https://img.shields.io/badge/PHP-8.3-777BB4?logo=php&logoColor=white)
+![PHP 8.3](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
 ![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
 ![Livewire 4](https://img.shields.io/badge/Livewire-4-FB70A9?logo=livewire&logoColor=white)
 ![PHPStan](https://img.shields.io/badge/PHPStan-Larastan-2A5EA7)
@@ -68,13 +68,13 @@ Le moteur est découplé de Laravel : chaque service est une classe pure, inject
 
 ## Stack
 
-- **Back-end :** PHP 8.3, Laravel 13, Fortify (authentification, 2FA, passkeys)
+- **Back-end :** PHP 8.4, Laravel 13, Fortify (authentification, 2FA, passkeys)
 - **Front-end :** Livewire 4, Flux, Vite
 - **Qualité :** PHPUnit, Laravel Pint, PHPStan (Larastan), GitHub Actions
 
 ## Démarrage local
 
-Prérequis : PHP 8.3, Composer 2, Node.js 22.
+Prérequis : PHP 8.4, Composer 2, Node.js 22.
 
 ```bash
 git clone https://github.com/Dayende-ib/pricing-engine.git
